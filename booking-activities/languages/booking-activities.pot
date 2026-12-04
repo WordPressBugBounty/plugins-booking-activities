@@ -2,14 +2,14 @@
 # This file is distributed under the GPL3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Booking Activities 1.19.9\n"
+"Project-Id-Version: Booking Activities 1.19.10\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/booking-activities\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-27T22:35:16+00:00\n"
+"POT-Creation-Date: 2026-12-03T15:54:54+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: booking-activities\n"
@@ -410,17 +410,17 @@ msgid "Learn more"
 msgstr ""
 
 #: controller/controller-bookings.php:114
-#: controller/controller-bookings.php:227
-#: controller/controller-bookings.php:278
-#: controller/controller-bookings.php:426
-#: controller/controller-bookings.php:564
-#: controller/controller-bookings.php:647
-#: controller/controller-bookings.php:765
-#: controller/controller-bookings.php:830
-#: controller/controller-bookings.php:883
-#: controller/controller-bookings.php:1025
-#: controller/controller-bookings.php:1168
-#: controller/controller-bookings.php:1279
+#: controller/controller-bookings.php:233
+#: controller/controller-bookings.php:284
+#: controller/controller-bookings.php:438
+#: controller/controller-bookings.php:582
+#: controller/controller-bookings.php:671
+#: controller/controller-bookings.php:789
+#: controller/controller-bookings.php:854
+#: controller/controller-bookings.php:907
+#: controller/controller-bookings.php:1053
+#: controller/controller-bookings.php:1196
+#: controller/controller-bookings.php:1307
 msgid "Invalid booking selection."
 msgstr ""
 
@@ -441,79 +441,79 @@ msgid "An error occurred while trying to cancel the booking."
 msgstr ""
 
 #. translators: %s = Booking ID
-#: controller/controller-bookings.php:236
-#: controller/controller-bookings.php:287
+#: controller/controller-bookings.php:242
+#: controller/controller-bookings.php:293
 #, php-format
 msgid "Booking #%s cannot be refunded."
 msgstr ""
 
 #. translators: %s = Booking group ID
-#: controller/controller-bookings.php:245
-#: controller/controller-bookings.php:296
+#: controller/controller-bookings.php:251
+#: controller/controller-bookings.php:302
 #, php-format
 msgid "Booking group #%s cannot be refunded."
 msgstr ""
 
-#: controller/controller-bookings.php:308
+#: controller/controller-bookings.php:314
 msgid "The selected refund method is not valid."
 msgstr ""
 
-#: controller/controller-bookings.php:317
+#: controller/controller-bookings.php:323
 msgid "Your refund request has been sent. We will contact you soon."
 msgstr ""
 
-#: controller/controller-bookings.php:325
+#: controller/controller-bookings.php:331
 msgid "Error occurs while trying to request a refund. Please contact the administrator."
 msgstr ""
 
-#: controller/controller-bookings.php:349
-#: controller/controller-bookings.php:472
+#: controller/controller-bookings.php:355
+#: controller/controller-bookings.php:484
 msgid "An error occurred while trying to change the booking status."
 msgstr ""
 
-#: controller/controller-bookings.php:448
+#: controller/controller-bookings.php:460
 msgid "The selected status is not valid."
 msgstr ""
 
-#: controller/controller-bookings.php:457
+#: controller/controller-bookings.php:469
 msgid "Some of the selected bookings cannot be changed to this status."
 msgstr ""
 
-#: controller/controller-bookings.php:464
+#: controller/controller-bookings.php:476
 msgid "Some of the selected booking groups cannot be changed to this status."
 msgstr ""
 
-#: controller/controller-bookings.php:482
+#: controller/controller-bookings.php:494
 msgid "An error occurred while trying to change the booking payment status."
 msgstr ""
 
-#: controller/controller-bookings.php:582
+#: controller/controller-bookings.php:600
 msgid "The new quantity is not valid."
 msgstr ""
 
-#: controller/controller-bookings.php:590
+#: controller/controller-bookings.php:608
 msgid "An error occurred while trying to change the booking quantity."
 msgstr ""
 
-#: controller/controller-bookings.php:765
+#: controller/controller-bookings.php:789
 msgid "No activities match all the selected bookings."
 msgstr ""
 
-#: controller/controller-bookings.php:827
+#: controller/controller-bookings.php:851
 msgid "The selected booking's booking form could not be retrieved."
 msgstr ""
 
-#: controller/controller-bookings.php:830
+#: controller/controller-bookings.php:854
 msgid "No calendars match all the selected bookings."
 msgstr ""
 
-#: controller/controller-bookings.php:894
+#: controller/controller-bookings.php:918
 #: functions/functions-booking-system.php:1594
 msgid "You haven't picked any events. Please pick an event first."
 msgstr ""
 
 #. translators: %s = Booking ID (integer)
-#: controller/controller-bookings.php:925
+#: controller/controller-bookings.php:949
 #: functions/functions-woocommerce.php:2538
 #: functions/functions-woocommerce.php:2670
 #: functions/functions-woocommerce.php:2935
@@ -521,20 +521,20 @@ msgstr ""
 msgid "Booking #%s"
 msgstr ""
 
-#: controller/controller-bookings.php:943
+#: controller/controller-bookings.php:967
 msgid "You must select a different event than the current one."
 msgstr ""
 
-#: controller/controller-bookings.php:945
+#: controller/controller-bookings.php:969
 msgid "An error occurred while trying to reschedule the bookings."
 msgstr ""
 
-#: controller/controller-bookings.php:1043
+#: controller/controller-bookings.php:1071
 msgid "The selected notification is not valid."
 msgstr ""
 
 #. translators: %s = number of bookings
-#: controller/controller-bookings.php:1112
+#: controller/controller-bookings.php:1140
 #, php-format
 msgid "The notification has been sent for %s booking."
 msgid_plural "The notification has been sent for %s bookings."
@@ -542,83 +542,84 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s = link labelled "Trigger manually"
-#: controller/controller-bookings.php:1118
+#: controller/controller-bookings.php:1146
 #, php-format
 msgid "Please be patient, the notifications are sent asynchronously (%s)."
 msgstr ""
 
 #. translators: %s = link labelled "Trigger manually"
-#: controller/controller-bookings.php:1118
+#: controller/controller-bookings.php:1146
 msgid "Trigger manually"
 msgstr ""
 
-#: controller/controller-bookings.php:1121
+#: controller/controller-bookings.php:1149
 #: view/view-backend-bookings-dialogs.php:299
 msgid "Notifications sent to the same recipient will be merged."
 msgstr ""
 
-#: controller/controller-bookings.php:1123
+#: controller/controller-bookings.php:1151
 msgid "You must wait 3 minutes before you can send the same notification again to the same recipient."
 msgstr ""
 
-#: controller/controller-bookings.php:1137
+#: controller/controller-bookings.php:1165
 msgid "Some notifications have not been sent due to their settings."
 msgstr ""
 
-#: controller/controller-bookings.php:1140
+#: controller/controller-bookings.php:1168
 msgid "Some notifications have been sent, but the server returned an error. This may be an error in your SMTP server configuration."
 msgstr ""
 
-#: controller/controller-bookings.php:1192
+#: controller/controller-bookings.php:1220
 msgid "An error occurred while trying to delete the bookings."
 msgstr ""
 
-#: controller/controller-bookings.php:1298
+#: controller/controller-bookings.php:1330
 msgid "An error occurred while trying to retrieve the selected groups bookings."
 msgstr ""
 
-#: controller/controller-bookings.php:1375
+#: controller/controller-bookings.php:1407
 msgid "The link has been correctly generated. Use the link above to export your bookings."
 msgstr ""
 
-#: controller/controller-bookings.php:1390
+#: controller/controller-bookings.php:1422
 msgid "Your secret key has been changed. The old links that you have generated won't work anymore."
 msgstr ""
 
-#: controller/controller-bookings.php:1493
-#: controller/controller-bookings.php:1625
-#: controller/controller-bookings.php:1692
+#: controller/controller-bookings.php:1525
+#: controller/controller-bookings.php:1657
+#: controller/controller-bookings.php:1728
 #: controller/controller-forms.php:1948
 msgid "Missing secret key."
 msgstr ""
 
-#: controller/controller-bookings.php:1497
-#: controller/controller-bookings.php:1629
-#: controller/controller-bookings.php:1696
+#: controller/controller-bookings.php:1529
+#: controller/controller-bookings.php:1661
+#: controller/controller-bookings.php:1732
 #: controller/controller-forms.php:1952
 msgid "Invalid secret key."
 msgstr ""
 
-#: controller/controller-bookings.php:1503
+#: controller/controller-bookings.php:1535
 msgid "Invalid or expired export ID."
 msgstr ""
 
-#: controller/controller-bookings.php:1506
+#: controller/controller-bookings.php:1538
 msgid "The secret key doesn't match the user who has generated the export."
 msgstr ""
 
-#: controller/controller-bookings.php:1529
+#: controller/controller-bookings.php:1561
 msgid "Invalid export type."
 msgstr ""
 
-#: controller/controller-bookings.php:1533
-#: controller/controller-bookings.php:1633
-#: controller/controller-bookings.php:1700
+#: controller/controller-bookings.php:1565
+#: controller/controller-bookings.php:1665
+#: controller/controller-bookings.php:1736
 #: controller/controller-forms.php:1978
 msgid "Invalid filename."
 msgstr ""
 
-#: controller/controller-bookings.php:1545
+#: controller/controller-bookings.php:1577
+#: controller/controller-bookings.php:1677
 #: controller/controller-forms.php:804
 #: controller/controller-forms.php:1297
 #: controller/controller-forms.php:1304
@@ -631,7 +632,7 @@ msgstr ""
 msgid "You are not allowed to do that."
 msgstr ""
 
-#: controller/controller-bookings.php:1688
+#: controller/controller-bookings.php:1724
 msgid "Invalid booking ID."
 msgstr ""
 
@@ -2488,8 +2489,8 @@ msgid "You cannot book a group if any of its events starts after %s."
 msgstr ""
 
 #. translators: %s = Booking group ID (integer)
-#: functions/functions-booking-system.php:3956
-#: functions/functions-booking-system.php:4081
+#: functions/functions-booking-system.php:3957
+#: functions/functions-booking-system.php:4082
 #: functions/functions-bookings.php:1495
 #: functions/functions-bookings.php:1602
 #: functions/functions-woocommerce.php:772
@@ -3098,7 +3099,7 @@ msgid "Please enter {nb} or more characters."
 msgstr ""
 
 #: functions/functions-global.php:451
-#: functions/functions-global.php:1880
+#: functions/functions-global.php:1885
 msgid "Loading"
 msgstr ""
 
@@ -3304,35 +3305,35 @@ msgstr ""
 msgid "Current user"
 msgstr ""
 
-#: functions/functions-global.php:1824
+#: functions/functions-global.php:1829
 #: view/view-templates-dialogs.php:1113
 msgid "Site setting"
 msgstr ""
 
-#: functions/functions-global.php:1825
+#: functions/functions-global.php:1830
 msgid "Specific values"
 msgstr ""
 
-#: functions/functions-global.php:1826
+#: functions/functions-global.php:1831
 msgid "Site setting + specific values"
 msgstr ""
 
 #. translators: Followed by a date. E.g.: From 04/02/2021.
-#: functions/functions-global.php:1843
+#: functions/functions-global.php:1848
 #: view/view-bookings.php:204
 msgctxt "date"
 msgid "From"
 msgstr ""
 
 #. translators: Followed by a date. E.g.: To 04/02/2021.
-#: functions/functions-global.php:1844
+#: functions/functions-global.php:1849
 #: view/view-bookings.php:205
 msgctxt "date"
 msgid "To"
 msgstr ""
 
 #. translators: %d is a variable number of days
-#: functions/functions-global.php:2518
+#: functions/functions-global.php:2523
 #, php-format
 msgid "%d day"
 msgid_plural "%d days"
@@ -3340,7 +3341,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d is a variable number of hours
-#: functions/functions-global.php:2523
+#: functions/functions-global.php:2528
 #, php-format
 msgid "%d hour"
 msgid_plural "%d hours"
@@ -3348,7 +3349,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d is a variable number of minutes
-#: functions/functions-global.php:2528
+#: functions/functions-global.php:2533
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
@@ -3356,7 +3357,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d is a variable number of minutes
-#: functions/functions-global.php:2533
+#: functions/functions-global.php:2538
 #, php-format
 msgid "%d second"
 msgid_plural "%d seconds"
